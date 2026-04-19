@@ -10,6 +10,7 @@ A Python-based project that converts PDF files into audiobooks using text extrac
 🔌 Easily extendable for cloud TTS (AWS / Google)
 💾 Generates audiobook as .wav file
 🧠 Project Architecture
+```text
 pdf-audiobook/
 │
 ├── main.py
@@ -28,7 +29,7 @@ pdf-audiobook/
 │
 ├── factory/
    └── tts_factory.py
-   
+```   
 ⚙️ How It Works
 PDF File → Text Extraction → Text Chunking → TTS Engine → WAV Audiobook
 Step-by-step flow:
