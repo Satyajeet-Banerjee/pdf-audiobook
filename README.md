@@ -46,7 +46,7 @@ pyttsx3 (offline text-to-speech)
 
 📦 Installation
 1. Clone repository
-git clone https://github.com/your-username/pdf-audiobook.git
+git clone  https://github.com/Satyajeet-Banerjee/pdf-audiobook
 cd pdf-audiobook
 
 2. Create virtual environment
